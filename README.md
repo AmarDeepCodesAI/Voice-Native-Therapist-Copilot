@@ -167,11 +167,21 @@ http://localhost:5173
 # 📸 Application Modules
 
 * Dashboard
+  <img width="1912" height="917" alt="image" src="https://github.com/user-attachments/assets/9aec0555-755b-42da-8144-b8f994f8c0f8" />
+  <img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/01335152-d571-478c-a202-266b26318d28" />
+  <img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/433fbe71-fc26-4230-901f-84d3e4bce8b7" />
+  <img width="1907" height="907" alt="image" src="https://github.com/user-attachments/assets/29d6c1f9-ad8f-4d06-9d0d-49a4f34df6ab" />
 * Patients
+  <img width="1917" height="916" alt="image" src="https://github.com/user-attachments/assets/99c4a0a4-0553-4201-bcb7-1d471f53cbd8" />
 * Sessions
+  <img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/5e106e34-0f8e-4ade-a5fa-2e67930b337e" />
 * Risk Monitor
+  <img width="1917" height="916" alt="image" src="https://github.com/user-attachments/assets/3f604ed7-e0d9-4a29-b2b3-8acfee553929" />
 * Analytics
+  <img width="1902" height="917" alt="image" src="https://github.com/user-attachments/assets/ba0ec6df-b986-4685-8aa5-ac47ab2afe98" />
 * Settings
+  <img width="1912" height="915" alt="image" src="https://github.com/user-attachments/assets/36c35433-5925-4576-86f8-7340fbc45e7d" />
+
 
 ---
 
